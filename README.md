@@ -18,7 +18,7 @@ A reverse leveraged-buyout analysis of the recommended take-private of DCC plc b
 
 1. **Debt paydown and 4% growth alone don't reach a typical 20% buyout hurdle.** The flat-multiple case returns about 17%.
 2. **The thesis is multiple arbitrage.** Buying DCC priced as a fuel and LPG distributor and selling it as an energy infrastructure platform is what makes the returns work.
-3. **Shareholders negotiated hard.** Moving from the rejected 5,800p approach to 6,525p cut the sponsors' flat-multiple IRR from about 20% to 17%. Some shareholders still opposed the deal, arguing they were selling the re-rating option too cheaply.
+3. **Shareholders negotiated hard.** Moving from the rejected 5,800p approach to 6,525p cut the sponsors' flat-multiple IRR from about 20% to 17%. Some large shareholders still opposed the deal. If the re-rating thesis is right, they had a point.
 
 ## Files
 
